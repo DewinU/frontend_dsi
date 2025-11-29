@@ -12,7 +12,6 @@ import type {
   StrapiResponse,
   User,
   Venta,
-  DetalleVenta,
 } from '../types';
 
 const getAuthToken = (): string | null => {

@@ -1,6 +1,5 @@
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { ventasAPI } from '../services/api';
-import type { Venta } from '../types';
 
 export const useVentas = (params?: {
   populate?: string;

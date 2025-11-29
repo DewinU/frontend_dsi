@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { useQuery } from '@tanstack/react-query';
 import toast from 'react-hot-toast';
 import { generatePDF } from '../utils/pdfGenerator';
 import { InventarioReport } from '../components/reports/InventarioReport';

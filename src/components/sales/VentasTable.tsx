@@ -24,7 +24,6 @@ const ActionCellRenderer = ({
   data,
   onView,
   onCancel,
-  onDelete,
 }: ActionCellRendererProps) => {
   if (!data) return null;
 
